@@ -1,4 +1,5 @@
-# Possible Future Features (accumulated for convenience):
+# Possible Future Features 
+## (accumulated for convenience)
 
 * More browsers (Firefox, Internet Explorer, and Edge planned, but requires testing)
 * Mac/Linux support (probably not, they don't use batch files anyway)
